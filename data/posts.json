@@ -367,8 +367,8 @@
     "image": "2026-11-30.jpg",
     "has_image": true,
     "posted": {
-      "instagram": false,
-      "facebook": false
+      "instagram": true,
+      "facebook": true
     }
   },
   {
